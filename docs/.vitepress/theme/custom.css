@@ -129,7 +129,7 @@ p.classification {
   margin-top: 0;
 }
 
-/* Badge for real external press / science sources (vs fictional dossiers) */
+/* Badge for real external press / science sources */
 .source-badge {
   display: inline-block;
   font-family: var(--rs-mono);

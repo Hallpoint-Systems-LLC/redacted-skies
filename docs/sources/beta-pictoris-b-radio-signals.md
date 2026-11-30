@@ -4,6 +4,8 @@ date: 2026-09-22
 outlet: BBC Sky at Night Magazine
 author: Iain Todd
 externalUrl: https://www.skyatnightmagazine.com/news/radio-signals-detected-beta-pictoris-b
+category: Science
+takeaway: "First confirmed radio detection from a single exoplanet — auroral/magnetic, not E.T."
 tags:
   - exoplanet
   - radio
@@ -18,7 +20,7 @@ tags:
 
 <div class="file-stamp">PRESS CLIPPING</div>
 
-<p class="source-badge">Real published science article — not a fictional dossier</p>
+<p class="source-badge">Published science article — summarized + linked</p>
 
 <div class="dossier-meta">
 
@@ -68,6 +70,4 @@ Full article by Iain Todd. This page is a summary only — do not treat it as a 
 ## Related on Redacted Skies
 
 - [CNN — first radio emission from an exoplanet](/sources/cnn-radio-emission-beta-pictoris-b) — same discovery, later wire coverage (arXiv; not yet peer-reviewed)
-- [Sources index](/sources/) — all real press clippings
-- [Sightings archive](/sightings/) — fictional case files (separate lane)
-- [Disclosure Timeline](/disclosure-timeline) — cultural chronology (entertainment)
+- [Archive index](/sources/) — all source entries

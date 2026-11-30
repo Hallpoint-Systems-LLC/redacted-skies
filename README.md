@@ -1,10 +1,10 @@
 # Redacted Skies
 
-**The skies aren't empty.**
+**A curated archive of real reporting on UAP and the search for extraterrestrial life.**
 
 **Live:** https://witty-desert-0e0aa7810.5.azurestaticapps.net/
 
-Redacted Skies is a fun, conspiracy-flavored static site about aliens being real — told as declassified dossiers, sighting case files, crash-site speculation, and a disclosure timeline. Tone is intriguing and tongue-in-cheek, never mean-spirited.
+Redacted Skies summarizes published journalism and science coverage — honestly, respectfully, and always with a link to the original. No invented cases, people, dates, documents, or quotes. Tone keeps a quiet declassified-file aesthetic; the facts stay with the sources.
 
 Built with [VitePress](https://vitepress.dev) (Vue 3) and ready for [Azure Static Web Apps](https://learn.microsoft.com/azure/static-web-apps/).
 
@@ -42,19 +42,17 @@ That folder is what Azure Static Web Apps (and any static host) should serve. It
 .
 ├── docs/                      # VitePress site root
 │   ├── .vitepress/
-│   │   ├── config.ts          # Theme, nav, sidebar, dark dossier vibe
-│   │   └── theme/             # Custom CSS (redaction bars, mono timestamps)
+│   │   ├── config.ts          # Theme, nav, sidebar, dark archive vibe
+│   │   └── theme/             # Custom CSS + LatestSources / ArchiveIndex
 │   ├── public/                # Favicon, logo, OG placeholder, SWA config
-│   ├── sightings/             # Sample (fictional) case files
-│   ├── crash-sites/           # Recovered-tech speculation
 │   ├── sources/               # Real press clippings — summarize + link out
-│   │   ├── index.md
+│   │   ├── index.md           # Archive index (auto-grouped by category)
 │   │   ├── CONTRIBUTING.md    # How to add the next article
 │   │   └── *.md               # One page per external article
-│   ├── index.md               # Home hero + feature cards
-│   ├── getting-started.md
-│   ├── disclosure-timeline.md
-│   └── about.md
+│   ├── sources.data.ts        # createContentLoader for home + archive lists
+│   ├── sourceCategories.ts    # Preferred category display order
+│   ├── index.md               # Home hero + latest entries
+│   └── about.md               # What the archive is / how to suggest a source
 ├── .github/workflows/
 │   └── azure-static-web-apps-witty-desert-0e0aa7810.yml
 ├── package.json
@@ -83,22 +81,20 @@ Triggers: push to `main` only (no pull-request preview deploys).
 
 ## Content map
 
-- **Home** — hero (“The skies aren't empty”), pitch, feature cards
-- **Getting Started** — how to read the files
-- **Sightings** — sample cases (Roswell mythos, Nimitz folklore, Midwest mosaic) — fiction
-- **Crash Sites** — alloy anomalies & propulsion speculation — fiction
-- **Sources** — real external articles (press/science); summarize + link out; see `docs/sources/CONTRIBUTING.md`
-- **Disclosure Timeline** — cultural chronology with redaction flair
-- **About** — brand and ground rules
+- **Home** — brand hero, what the archive is, latest entries (auto from frontmatter)
+- **Archive (`/sources/`)** — real external articles grouped by category (only non-empty groups)
+- **About** — policy, selection rules, GitHub issues link for suggestions
+- **Contribute** — steps to add a clipping
 
 ### Adding a real article
 
-1. Add `docs/sources/<slug>.md` with frontmatter (`title`, `date`, `outlet`, `author`, `externalUrl`, `tags`).
+1. Add `docs/sources/<slug>.md` with frontmatter (`title`, `date`, `outlet`, `author`, `externalUrl`, `category`, `takeaway`, `tags`).
 2. Summarize accurately; link to the original; do **not** paste full article text.
-3. List it on `docs/sources/index.md` and under the **Sources** sidebar group in `docs/.vitepress/config.ts`.
+3. Add the page under the **Archive** sidebar group in `docs/.vitepress/config.ts`.
+4. Home and `/sources/` update automatically via `docs/sources.data.ts`.
 
 Details: [`docs/sources/CONTRIBUTING.md`](docs/sources/CONTRIBUTING.md).
 
 ## License
 
-MIT — see project license if added. Fictional dossier content is entertainment; Sources pages summarize third-party journalism and link out.
+MIT — see project license if added. Archive pages summarize third-party journalism and link out; they are not full-text reprints.

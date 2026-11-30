@@ -4,6 +4,8 @@ date: 2026-11-13
 outlet: FOX 8 Cleveland (WJW) / NewsNation
 author: Jesse Weber
 externalUrl: https://fox8.com/news/tentacled-ufo-experts-have-explanation-for-bizarre-alaskan-sight/
+category: Sightings
+takeaway: "Genuine-looking footage near Elmendorf-Richardson; experts: officially unidentified, most likely a high-altitude balloon"
 tags:
   - sighting
   - uap
@@ -18,7 +20,7 @@ tags:
 
 <div class="file-stamp">PRESS CLIPPING</div>
 
-<p class="source-badge">Real published journalism — not a fictional dossier</p>
+<p class="source-badge">Published journalism — summarized + linked</p>
 
 <div class="dossier-meta">
 
@@ -70,6 +72,4 @@ Full article by Jesse Weber (via NewsNation). This page is a summary only — do
 
 ## Related on Redacted Skies
 
-- [Sources index](/sources/) — all real press clippings
-- [Sightings archive](/sightings/) — fictional case files (separate lane)
-- [Disclosure Timeline](/disclosure-timeline) — cultural chronology (entertainment)
+- [Archive index](/sources/) — all source entries
