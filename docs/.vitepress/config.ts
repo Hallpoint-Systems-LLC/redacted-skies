@@ -42,6 +42,22 @@ export default defineConfig({
         items: [
           { text: 'All sources', link: '/sources/' },
           {
+            text: 'Fox/Yahoo — Unsealed UFO Files',
+            link: '/sources/fox-yahoo-unsealed-ufo-files'
+          },
+          {
+            text: 'Fox/Yahoo — Pentagon Nevada Bunker',
+            link: '/sources/fox-yahoo-pentagon-nevada-bunker'
+          },
+          {
+            text: 'House Oversight — UAP Hearing (2023)',
+            link: '/sources/house-uap-hearing-2023-07-26'
+          },
+          {
+            text: 'Daily Mail — Moshier Alien Claims',
+            link: '/sources/daily-mail-moshier-aliens-among-us'
+          },
+          {
             text: 'FOX 8 — Alaska Tentacled UFO',
             link: '/sources/fox8-alaska-tentacled-ufo'
           },
