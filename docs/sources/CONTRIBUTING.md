@@ -33,9 +33,10 @@ tags:
 Use an existing category when it fits. Preferred names (rendered only when at least one entry uses them):
 
 - `Government & Disclosure`
+- `Hearings & Documents`
+- `Claims & Testimony`
 - `Science`
 - `Sightings`
-- `Hearings & Documents`
 
 A new category string is fine when none of the above fit — it will appear on the archive index automatically (sorted after the preferred list). Do **not** add placeholder or example entries.
 
