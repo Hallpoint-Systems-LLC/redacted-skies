@@ -2,45 +2,43 @@
 
 <p class="classification">Classification: PUBLIC // CLEARANCE: ANYONE</p>
 
-<div class="file-stamp">MANIFESTO</div>
+<div class="file-stamp">ARCHIVE BRIEF</div>
 
-**Redacted Skies** is a static site for people who like their conspiracy aesthetic with a smile. We explore the idea that aliens are real and existent — as culture, as story, as a delicious “what if” — without punching down on real people or pretending we hold a master key to the hangar.
+**Redacted Skies** is a curated archive of **real, published reporting** on unidentified anomalous phenomena (UAP) and the scientific search for extraterrestrial life.
 
-## The brand
+The tone keeps a quiet, declassified-file aesthetic. The content does not: every entry is sourced from journalism or science coverage that anyone can open and read.
 
-- **Name:** Redacted Skies  
-- **Tone:** Intriguing, slightly tongue-in-cheek, declassified-file chic  
-- **Thesis:** The skies aren’t empty  
-- **Promise:** Entertainment first; speculation labeled; no real secrets claimed
+## What this archive is
 
-## What this is
+- Short summaries of **published** articles and reports
+- Clear statements of **what the source concluded** (including when experts favor a mundane explanation)
+- Outbound links to the original — we do **not** reprint full articles
+- A respectful space for people who take the subject seriously
 
-A VitePress-powered archive of sample dossiers, crash-site daydreams, a disclosure timeline, and a **Sources** desk for real external articles. Built to deploy as static HTML — no API, no login, no tracking of your clearance level.
+## How entries are chosen
 
-Fictional files and real press live in separate folders. Sources pages summarize published reporting and link out; they do not republish full articles.
+1. The piece must be **real and published** (news outlet, magazine, scientific press, official hearing record, etc.) with a stable public URL.
+2. We **summarize accurately** and link out. No invented cases, people, dates, documents, or quotes.
+3. Light dossier framing (stamps, classification lines) is decorative only — it never overrides the source’s conclusions.
 
-## What this isn’t
+## Suggest a source
 
-- Not investigative journalism (Sources summarizes others’ reporting)  
-- Not a dump of real classified material  
-- Not a place that targets private individuals  
-- Not mean-spirited
+Found a credible article that belongs here? Open a GitHub issue:
 
-## Credits
+**→ [github.com/Hallpoint-Systems-LLC/redacted-skies/issues](https://github.com/Hallpoint-Systems-LLC/redacted-skies/issues)**
 
-Site concept and copy: Redacted Skies project.  
-Stack: [VitePress](https://vitepress.dev) on Vue 3, hosted for Azure Static Web Apps.
+Editors: see [How to add a source](/sources/CONTRIBUTING) for the markdown checklist.
 
-## Contact the archives
+## Stack
 
-Found a typo in the black bars? Want to suggest a fictional case ID? Open an issue on the [GitHub repository](https://github.com/Hallpoint-Systems-LLC/redacted-skies).
+Built with [VitePress](https://vitepress.dev) (Vue 3) and hosted as static HTML on Azure Static Web Apps — no API, no login.
 
 ---
 
 <div class="dossier-meta">
 
 <strong>SITE:</strong> <code>REDACTED SKIES</code><br>
-<strong>MOTTO:</strong> <code>THE SKIES AREN'T EMPTY</code><br>
-<strong>BUILD:</strong> <code>STATIC // DOSSIER MODE</code>
+<strong>POLICY:</strong> <code>REAL PUBLISHED SOURCES ONLY</code><br>
+<strong>BUILD:</strong> <code>STATIC // ARCHIVE MODE</code>
 
 </div>

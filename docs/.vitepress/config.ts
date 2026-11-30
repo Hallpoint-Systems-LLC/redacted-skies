@@ -1,10 +1,12 @@
 import { defineConfig } from 'vitepress'
 
+const description =
+  'A curated archive of real reporting on UAP and the search for extraterrestrial life — summarized accurately, linked to the original source.'
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: 'Redacted Skies',
-  description:
-    'Declassified files, anomalous sightings, and the quietly obvious truth: the skies are not empty.',
+  description,
   lang: 'en-US',
   cleanUrls: true,
   lastUpdated: true,
@@ -13,26 +15,12 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#0a0e14' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Redacted Skies' }],
-    [
-      'meta',
-      {
-        property: 'og:description',
-        content:
-          'Declassified files, anomalous sightings, and the quietly obvious truth: the skies are not empty.'
-      }
-    ],
+    ['meta', { property: 'og:description', content: description }],
     // Placeholder social image — replace with a real asset when available
     ['meta', { property: 'og:image', content: '/og-placeholder.svg' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:title', content: 'Redacted Skies' }],
-    [
-      'meta',
-      {
-        name: 'twitter:description',
-        content:
-          'Declassified files, anomalous sightings, and the quietly obvious truth: the skies are not empty.'
-      }
-    ],
+    ['meta', { name: 'twitter:description', content: description }],
     ['meta', { name: 'twitter:image', content: '/og-placeholder.svg' }],
     ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }]
   ],
@@ -43,43 +31,16 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Getting Started', link: '/getting-started' },
-      { text: 'Sightings', link: '/sightings/' },
-      { text: 'Crash Files', link: '/crash-sites/' },
-      { text: 'Sources', link: '/sources/' },
-      { text: 'Timeline', link: '/disclosure-timeline' },
-      { text: 'About', link: '/about' }
+      { text: 'Archive', link: '/sources/' },
+      { text: 'About', link: '/about' },
+      { text: 'Contribute', link: '/sources/CONTRIBUTING' }
     ],
 
     sidebar: [
       {
-        text: 'Field Manual',
+        text: 'Archive',
         items: [
-          { text: 'Getting Started', link: '/getting-started' },
-          { text: 'How to Read the Files', link: '/getting-started#how-to-read-the-files' }
-        ]
-      },
-      {
-        text: 'Archives',
-        items: [
-          { text: 'Sightings Index', link: '/sightings/' },
-          { text: 'Case RS-1947-ROSWELL', link: '/sightings/rs-1947-roswell' },
-          { text: 'Case RS-2004-NIMITZ', link: '/sightings/rs-2004-nimitz' },
-          { text: 'Case RS-2019-MIDWEST', link: '/sightings/rs-2019-midwest' }
-        ]
-      },
-      {
-        text: 'Recovered Materials',
-        items: [
-          { text: 'Crash Sites Overview', link: '/crash-sites/' },
-          { text: 'Alloy Anomalies', link: '/crash-sites/alloy-anomalies' },
-          { text: 'Propulsion Speculation', link: '/crash-sites/propulsion' }
-        ]
-      },
-      {
-        text: 'Sources',
-        items: [
-          { text: 'Sources Index', link: '/sources/' },
+          { text: 'All sources', link: '/sources/' },
           {
             text: 'FOX 8 — Alaska Tentacled UFO',
             link: '/sources/fox8-alaska-tentacled-ufo'
@@ -91,15 +52,14 @@ export default defineConfig({
           {
             text: 'Beta Pictoris b Radio Signals',
             link: '/sources/beta-pictoris-b-radio-signals'
-          },
-          { text: 'How to Add a Source', link: '/sources/CONTRIBUTING' }
+          }
         ]
       },
       {
-        text: 'The Bigger Picture',
+        text: 'Project',
         items: [
-          { text: 'Disclosure Timeline', link: '/disclosure-timeline' },
-          { text: 'About Redacted Skies', link: '/about' }
+          { text: 'About', link: '/about' },
+          { text: 'How to add a source', link: '/sources/CONTRIBUTING' }
         ]
       }
     ],
@@ -112,8 +72,9 @@ export default defineConfig({
     ],
 
     footer: {
-      message: 'For entertainment and curious minds. No classified documents were harmed.',
-      copyright: 'Copyright © Redacted Skies — the skies aren\'t empty.'
+      message:
+        'Curated summaries of published reporting. Always read the original source.',
+      copyright: 'Copyright © Redacted Skies'
     },
 
     search: {
@@ -125,8 +86,8 @@ export default defineConfig({
     },
 
     docFooter: {
-      prev: 'Previous file',
-      next: 'Next file'
+      prev: 'Previous entry',
+      next: 'Next entry'
     },
 
     darkModeSwitchLabel: 'Appearance',

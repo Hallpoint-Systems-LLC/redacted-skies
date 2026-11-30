@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Redacted Skies — a fun, conspiracy-filled static site about aliens being real.",
+  "description": "Redacted Skies — a curated archive of real reporting on UAP and the search for extraterrestrial life.",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",

@@ -4,6 +4,8 @@ date: 2026-10-02
 outlet: CNN
 author: Jacopo Prisco
 externalUrl: https://www.cnn.com/2026/10/02/science/radio-signal-detection-exoplanet-beta-pictoris-b
+category: Science
+takeaway: "Direct auroral radio from Beta Pictoris b — magnetic field, not E.T.; preprint awaiting peer review"
 tags:
   - exoplanet
   - radio
@@ -19,7 +21,7 @@ tags:
 
 <div class="file-stamp">PRESS CLIPPING</div>
 
-<p class="source-badge">Real published science article — not a fictional dossier</p>
+<p class="source-badge">Published science article — summarized + linked</p>
 
 <div class="dossier-meta">
 
@@ -73,6 +75,4 @@ Full article by Jacopo Prisco (page title also: *Astronomers detect first-ever r
 ## Related on Redacted Skies
 
 - [Beta Pictoris b radio signals (BBC Sky at Night Magazine)](/sources/beta-pictoris-b-radio-signals) — same discovery, earlier magazine clipping
-- [Sources index](/sources/) — all real press clippings
-- [Sightings archive](/sightings/) — fictional case files (separate lane)
-- [Disclosure Timeline](/disclosure-timeline) — cultural chronology (entertainment)
+- [Archive index](/sources/) — all source entries

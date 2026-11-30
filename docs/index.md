@@ -1,38 +1,34 @@
 ---
 layout: home
 title: Redacted Skies
-titleTemplate: The skies aren't empty
+titleTemplate: Real reporting on UAP & life beyond Earth
 
 hero:
   name: Redacted Skies
-  text: The skies aren't empty
-  tagline: Declassified dossiers, anomalous sightings, and playfully serious speculation about visitors who never filed a flight plan.
+  text: A curated archive of real reporting
+  tagline: Published journalism and science coverage of UAP and the search for extraterrestrial life — summarized honestly, linked to the original, never invented.
   actions:
     - theme: brand
-      text: Open the Archives
-      link: /getting-started
-    - theme: alt
-      text: Browse Sightings
-      link: /sightings/
-    - theme: alt
-      text: Real Sources
+      text: Browse the Archive
       link: /sources/
+    - theme: alt
+      text: About this project
+      link: /about
+    - theme: alt
+      text: Suggest a source
+      link: https://github.com/Hallpoint-Systems-LLC/redacted-skies/issues
 
 features:
-  - title: Sightings
-    details: Case files from radar tracks, pilot reports, and midnight witnesses who swear the stars rearranged themselves.
-    link: /sightings/
-    linkText: Enter the archive
-  - title: Crash Files
-    details: Recovered scrap, impossible alloys, and propulsion theories that make physicists politely leave the room.
-    link: /crash-sites/
-    linkText: Review recovered tech
-  - title: Sources
-    details: Real press clippings and science reporting — summarized accurately, labeled clearly, linked out. Not fictional dossiers.
+  - title: Real sources only
+    details: Every entry is a published article or report. No invented cases, people, dates, documents, or quotes.
     link: /sources/
-    linkText: Open the Sources desk
-  - title: Disclosure Timeline
-    details: A tongue-in-cheek chronology of almost-admissions, foggy pressers, and documents with more black bars than ink.
-    link: /disclosure-timeline
-    linkText: Trace the trail
+    linkText: Open the archive
+  - title: What the source said
+    details: Summaries state what journalists and researchers actually concluded — including mundane explanations when that is the reporting.
+    link: /about
+    linkText: How we choose entries
+  - title: Link out, never reprint
+    details: We summarize and cite. Full text stays with the original outlet. Suggest additions via GitHub issues.
+    link: /sources/CONTRIBUTING
+    linkText: How to contribute
 ---
