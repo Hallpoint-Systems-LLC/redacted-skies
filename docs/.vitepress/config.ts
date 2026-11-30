@@ -58,6 +58,10 @@ export default defineConfig({
             link: '/sources/daily-mail-moshier-aliens-among-us'
           },
           {
+            text: 'AL.com — Amy Eskridge Scientists Investigation',
+            link: '/sources/al-com-amy-eskridge-scientists-investigation'
+          },
+          {
             text: 'FOX 8 — Alaska Tentacled UFO',
             link: '/sources/fox8-alaska-tentacled-ufo'
           },
